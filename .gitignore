@@ -1,0 +1,10 @@
+*.log
+*.zip
+*.dfmod
+.env*
+.vs/
+.vscode/
+.idea/
+Builds/
+Library/
+Temp/

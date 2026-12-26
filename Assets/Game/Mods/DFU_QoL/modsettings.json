@@ -1,0 +1,67 @@
+{
+  "Version": "1.0",
+  "Sections": [
+    {
+      "Name": "Enhancements",
+      "Description": "Journal, maps, inventory, rest and compass",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "EnhancedJournalEnabled",
+          "Description": "Enable enhanced quest journal with tabs and quick actions",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "EnhancedMapEnabled",
+          "Description": "Enable additional quest and building markers on maps",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "EnhancedInventoryEnabled",
+          "Description": "Enable inventory search, sorting, and equipment comparisons",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "EnhancedRestEnabled",
+          "Description": "Show the clock and add Rest or Loiter until a chosen time",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "CompassEnemyAlertEnabled",
+          "Description": "Highlight the compass when nearby enemies would prevent resting",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        }
+      ]
+    },
+    {
+      "Name": "Debug",
+      "Description": "Debug tools",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "DebugToolsEnabled",
+          "Description": "Enable Quest Preview and show quest, objective, and timer codes in the journal",
+          "KeyType": "Toggle",
+          "Value": false,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        }
+      ]
+    }
+  ]
+}

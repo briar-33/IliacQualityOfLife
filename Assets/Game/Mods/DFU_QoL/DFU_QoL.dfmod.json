@@ -1,0 +1,26 @@
+{
+    "ModTitle": "Iliac Bay Enhancements - Quality of Life",
+    "ModVersion": "1.0.0.158",
+    "ModAuthor": "briar33",
+    "ContactInfo": "",
+    "DFUnity_Version": "1.1.1",
+    "ModDescription": "Quest objectives, timers, message history, map and compass markers, inventory comparisons, rest controls and travel estimates.",
+    "GUID": "dfu-quality-of-life-journal-maps-inventory",
+    "Files": [
+        "Assets/Game/Mods/DFU_QoL/Scripts/Core/ModEntry.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/Core/QuestObjectiveTracker.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/Core/ModSettings.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/EnhancedQuestJournal.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/CompassMarkers.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/QuestTravelMap.cs",
+        "Assets/Game/Mods/DFU_QoL/modsettings.json",
+        "Assets/Game/Mods/DFU_QoL/quest_task_descriptions.json",
+        "Assets/Game/Mods/DFU_QoL/quest_objectives.json",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/QuestExteriorMap.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/Core/QuestJournalNotifications.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/EnhancedInventory.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/EnhancedRestWindow.cs",
+        "Assets/Game/Mods/DFU_QoL/Scripts/UI/TravelArrivalPopup.cs"
+    ],
+    "Dependencies": []
+}
